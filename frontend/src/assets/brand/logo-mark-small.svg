@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="行程手册 Logo：行迹（平面小尺寸版）">
+  <path fill="#0071E3" d="M50 0C84 0 100 16 100 50C100 84 84 100 50 100C16 100 0 84 0 50C0 16 16 0 50 0Z"/>
+  <path d="M29 70H51A10 10 0 0 0 51 50H47A10 10 0 0 1 47 30H71" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="29" cy="70" r="8" fill="#FFFFFF"/>
+  <circle cx="71" cy="30" r="9.5" fill="#FFFFFF"/>
+  <circle cx="71" cy="30" r="5.2" fill="#E59A3A"/>
+</svg>
